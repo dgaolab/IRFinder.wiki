@@ -1,0 +1,16 @@
+* [Manual Homepage](https://github.com/williamritchie/IRFinder/wiki/)   
+* [Download and Install](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install) 
+* [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-Reference)
+* [Trim Adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
+* [Quantify IR](https://github.com/williamritchie/IRFinder/wiki/Quantify-IR)
+* [IRFinder Output](https://github.com/williamritchie/IRFinder/wiki/IRFinder-Output)   
+* [Differential IR Analysis](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis)  
+    * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
+    * [<=2 replicates](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
+    * [>=3 replicates via GLM](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)       
+* [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot)    
+* [Report Bugs](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs)
+
+    
+
+
